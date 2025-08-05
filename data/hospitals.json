@@ -1,0 +1,26 @@
+[
+  {
+    "name": "City Care Hospital",
+    "location": "Delhi",
+    "generalBeds": 18,
+    "icuBeds": 8,
+    "ventilators": 12,
+    "lastUpdated": "2025-08-05T15:05:20.776Z"
+  },
+  {
+    "name": "Green Valley Medical Center",
+    "location": "Mumbai",
+    "generalBeds": 18,
+    "icuBeds": 10,
+    "ventilators": 6,
+    "lastUpdated": "2025-08-05T15:04:47.469Z"
+  },
+  {
+    "name": "Sunrise Hospital",
+    "location": "Bangalore",
+    "generalBeds": 2,
+    "icuBeds": 19,
+    "ventilators": 6,
+    "lastUpdated": "2025-08-05T15:05:20.777Z"
+  }
+]
